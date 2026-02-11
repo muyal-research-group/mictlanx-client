@@ -18,8 +18,10 @@ docs_dir: docs
 nav:
  - index.md
  - architecture.md
+ - introduction.md
  - prerequisites.md
  - getting-started.md
+ - use_cases.md
  - api.md
 extra_css:
   - stylesheets/extra.css
@@ -27,9 +29,6 @@ extra_css:
 plugins:
   - search
   - mkdocstrings
-  # - gen-files:
-  #     scripts:
-  #     - scripts/gen_ref_pages.py
 markdown_extensions:
   - pymdownx.highlight:
       anchor_linenums: true
